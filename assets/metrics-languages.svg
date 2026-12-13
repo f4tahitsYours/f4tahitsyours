@@ -21,13 +21,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="456.52080821940734" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="456.52080821940734" y="0" width="1.991052923285925" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="458.51186114269325" y="0" width="1.3790631032003486" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="459.89092424589364" y="0" width="0.05045892908716241" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.9413831749808" y="0" width="0.03099166050974543" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="459.9723748354905" y="0" width="0.027403726736327662" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.9997785622268" y="0" width="0.00022143777313580145" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="456.4957757270614" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="456.4957757270614" y="0" width="2.0161670150329933" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="458.51194274209445" y="0" width="1.3789874847707966" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="459.8909302268653" y="0" width="0.05045616226310222" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.94138638912835" y="0" width="0.030989961138127468" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="459.97237635026653" y="0" width="0.027402224102565022" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.9997785743691" y="0" width="0.0002214256309962509" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -89,8 +89,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>620 kB</div>
-                                <div>0.43%</div>
+                                <div>628 kB</div>
+                                <div>0.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
